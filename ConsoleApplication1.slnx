@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/" />
+  <Project Path="ConsoleApplication1/ConsoleApplication1.vcxproj" Id="b48beecd-60f7-4a70-81f9-0a49034a3b28">
+    <Platform Solution="Debug|x64" Project="Win32" />
+  </Project>
+</Solution>
